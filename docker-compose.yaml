@@ -1,0 +1,12 @@
+services :
+  db:
+    container_name : postgres_container
+    image : postgres:13
+    ports :
+      - 5000:5432
+    environment : 
+      POSTGRES_DB: weather_db
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: user_password
+    volumes : 
+      - ./postgres/data:/var/lib/postgresql/data

@@ -1,0 +1,13 @@
+# Abaikan folder Virtual Environment
+.venv/
+
+# Abaikan file environment yang berisi rahasia
+.env
+
+# Abaikan folder data PostgreSQL
+# Folder ini bisa menjadi sangat besar dan tidak seharusnya dilacak
+postgres/data/
+
+# Abaikan file cache Python
+__pycache__/
+*.pyc
